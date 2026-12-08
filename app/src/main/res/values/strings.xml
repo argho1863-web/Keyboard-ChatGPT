@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Cipher Keyboard</string>
+    <string name="accessibility_description">Reads visible text nodes and displays translations only when Cipher Keyboard is selected. Matching is limited to dot-and-dash cipher strings.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/keyboardRoot" android:orientation="vertical"
+    android:background="#DDE3EE" android:padding="3dp"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+    <include layout="@layout/translator_bar" />
+    <TextView android:id="@+id/modePreview" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:minHeight="30dp"
+        android:padding="5dp" android:text="Live cipher preview"
+        android:textSize="12sp" android:textColor="#172554" />
+    <LinearLayout android:id="@+id/keysArea" android:orientation="vertical"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp">
+        <Button android:id="@+id/modeToggle" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="match_parent" android:text="ABC / .-" />
+        <Button android:id="@+id/spaceKey" android:layout_width="0dp"
+            android:layout_weight="2" android:layout_height="match_parent" android:text="Space" />
+        <Button android:id="@+id/enterKey" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="match_parent" android:text="Enter" />
+        <Button android:id="@+id/backKey" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="match_parent" android:text="⌫" />
+    </LinearLayout>
+</LinearLayout>
